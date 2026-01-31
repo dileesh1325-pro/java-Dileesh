@@ -1,0 +1,20 @@
+[
+ {
+  "Description": "AWS",
+  "StartLine": 23,
+  "EndLine": 23,
+  "StartColumn": 24,
+  "EndColumn": 43,
+  "File": "Dockerfile-bad",
+  "SymlinkFile": "",
+  "Commit": "c8764d32b65029aa3efd7bc85b62ba9651bae72e",
+  "Entropy": 4.121928,
+  "Author": "melky",
+  "Email": "vignan.email@example.com",
+  "Date": "2026-01-26T14:56:37Z",
+  "Message": "bad dockerfile",
+  "Tags": [],
+  "RuleID": "aws-access-token",
+  "Fingerprint": "c8764d32b65029aa3efd7bc85b62ba9651bae72e:Dockerfile-bad:aws-access-token:23"
+ }
+]
